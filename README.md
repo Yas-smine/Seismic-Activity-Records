@@ -26,7 +26,7 @@ The dataset includes the following key fields:
 | country | Affected country |
 
 ---
-
+![Dashboard Preview](Earthquake_Dashboard.png)
 ## Visualizations Created
 
 1. **Tsunami Occurrence Pie Chart**  
@@ -52,7 +52,7 @@ The dataset includes the following key fields:
 A Tableau dashboard was created to **combine and interactively explore** all the visualizations above.  
 The dashboard is published to **Tableau Public** and can be accessed here:
 
-👉 *Add your Tableau Public link here*  
+👉 *Tableau Public link *  
 `https://public.tableau.com/views/Earthquakesdashboard_17594080185710/Tableaudebord2?:language=fr-FR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link`
 
 ---
